@@ -6,7 +6,7 @@
     "dependencies": {
         "core": "*",
         "nezha-diffdrive": "github:League-Robotics/pxt-nezha-diffdrive#v1.20261115.2",
-        "nezbot-calibrate": "github:League-Robotics/pxt-nezbot-calibrate#v0.20261016.1",
+        "nezbot-calibrate": "file:../pxt-nezbot-calibrate",
         "pxt-PlanetX": "github:elecfreaks/pxt-PlanetX#v1.6.7",
         "microphone": "*",
         "settings": "*"
@@ -16,6 +16,7 @@
         "src/main.blocks",
         "src/linefollower.ts",
         "src/tours.ts",
+        "src/gripper.ts",
         "src/main.ts"
     ],
     "supportedTargets": [
