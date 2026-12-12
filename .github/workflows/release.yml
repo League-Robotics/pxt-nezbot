@@ -5,7 +5,7 @@
 # WHAT THIS IMAGE IS: the CALIBRATION image for the fleet -- the hex carrying
 # the calwheels/calturn routines students run to measure a robot's wheel travel
 # and effective track width. It is deliberately NOT robot-specific: one image
-# runs on any Nezha board, and the numbers it reports are what get written back
+# runs on a Nezha or a Cutebot Pro, and the numbers it reports are what get written back
 # into that robot's own config.
 #
 # The verb names have now been renamed twice (calx/cala, then calj/calc, now
@@ -189,7 +189,7 @@ jobs:
           {
               echo "The **calibration image** — micro:bit **V2** firmware carrying the"
               echo "\`calwheels\` and \`calturn\` routines for measuring a robot's wheel"
-              echo "travel and effective track width. One image runs on any Nezha board."
+              echo "travel and effective track width. One image runs on a Nezha or a Cutebot Pro; it detects which."
               echo
               echo "To flash: download \`$HEX\`, plug the micro:bit in over USB, and"
               echo "drag the file onto the \`MICROBIT\` drive."
